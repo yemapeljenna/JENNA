@@ -1,0 +1,139 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fondo de la página */
+body {
+    background-image: url("./img/Fondo.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Contenedor principal */
+.login,
+.registro {
+    background-color: rgba(255, 229, 236, 0.95);
+    border-radius: 15px;
+    padding: 40px;
+    max-width: 500px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Título */
+h3 {
+    margin-bottom: 25px;
+    font-size: 28px;
+    color: #fb6b92;
+    font-weight: bold;
+}
+
+/* Formulario */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Labels */
+label {
+    text-align: left;
+    color: #333;
+    font-weight: 500;
+    margin-bottom: 5px;
+    display: block;
+}
+
+/* Inputs de texto */
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+    background-color: white;
+    border: 2px solid #fb6b92;
+    border-radius: 8px;
+    color: #333;
+    padding: 12px 15px;
+    width: 100%;
+    font-size: 15px;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="email"]:focus {
+    outline: none;
+    border-color: #ff517f;
+    box-shadow: 0 0 10px rgba(251, 107, 146, 0.3);
+}
+
+/* Checkbox */
+input[type="checkbox"] {
+    width: auto;
+}
+
+/* Botón */
+button {
+    background-color: #fb6b92;
+    color: white;
+    border-radius: 8px;
+    padding: 12px 20px;
+    width: 100%;
+    margin-top: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #ff517f;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(251, 107, 146, 0.4);
+}
+
+/* Enlaces */
+h5 {
+    margin-top: 15px;
+}
+
+h5 a {
+    color: #fb6b92;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+h5 a:hover {
+    color: #ff517f;
+    text-decoration: underline;
+}
+
+/* Mensajes de error */
+.error {
+    background-color: #ffe0e0;
+    color: #d63031;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    border-left: 4px solid #d63031;
+    text-align: left;
+}
+
+/* Mensajes de éxito */
+.success {
+    background-color: #d4f4dd;
+    color: #27ae60;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    border-left: 4px solid #27ae60;
+    text-align: left;
+}
